@@ -175,8 +175,20 @@ button:focus-visible {
 }
 
 #score {
-    font-size: 24px;
-    font-weight: bold;
+    font-size: clamp(26px, 5vw, 44px);
+    font-weight: 900;
+}
+
+.results-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+#home-button {
+    background: transparent;
+    color: #080808;
 }
 
 #results-list {
