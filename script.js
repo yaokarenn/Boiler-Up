@@ -1,19 +1,184 @@
-// Add more words here later.
-// You can replace these definitions with your preferred wording.
 const wordBank = [
-    {word: "Amiela Earhart", definition: "Born in 1897, this pioneering pilot joined Purdue in 1935 as a career counselor for women and an adviser in aeronautics. During her campus visits, she stayed in South Hall, now called Duhme Hall. She encouraged women to pursue careers beyond traditional expectations. Earhart disappeared with navigator Fred Noonan on July 2, 1937, during an attempt to fly around the world.\n\nOctober 2026 update: Purdue helped investigate a possible aircraft-shaped object at Nikumaroro, an island where some researchers believe she may have landed. The expedition found that the object was likely washed-up trees and not her airplane. Her disappearance remains unresolved."},
-
-    {word: "Neil Armstrong", definition: "A Purdue aeronautical engineering graduate from the Class of 1955 who became the first person to walk on the Moon on July 20, 1969. His Purdue experience included music and theater: he played baritone in the All-American Marching Band, was in Phi Delta Theta, and co-directed a student musical. Neil Armstrong Hall of Engineering opened in 2019, and the university continues to honor his legacy through the Neil Armstrong Scholarship and the Neil Armstrong Distinguished Visiting Professorship."},
-
-    {word: "World's Largest Drum", definition: "The world's largest drum is located in Elliott Hall of Music. It was built in 1921 by the Ludwig & Ludwig Company of Chicago and is 8 feet in diameter and 42 inches deep. The drum is used for special performances, including the Purdue All-American Marching Band's halftime shows."},
-    
-    {word: "Purdue Pete", definition: "Purdue Pete is the official mascot of Purdue University. He was created in 1940 as a costumed character to represent the university at athletic events and other campus activities. Purdue Pete is known for his large head, muscular build, and friendly demeanor, and he has become an iconic symbol of school spirit at Purdue."},
-
-    {word: "Clapping Circle", definition: "A circular space near the Memorial Union and Stewart Center. Stand in the center and clap to hear a high-pitched, chirping echo caused by sound reflecting off the surrounding steps!"},
-
-    {word: "WALC", definition: "The Wilmeth Active Learning Center is a popular campus study spot. Students gather here for group projects, exam cramming, and all-nighters—usually with laptops and an energy drink. The building features a large, open atrium with plenty of natural light, as well as classrooms and collaborative spaces designed to facilitate active learning."},
-
-    {word: "Den Pop", definition: "A giant fountain soda from the Discount Den near Purdue. You can mix different soda flavors to create your own combination—all for about $2"}
+    {
+        "word": "Amelia Earhart",
+        "meaning": "Pioneering pilot and Purdue career adviser",
+        "definition": "Earhart joined Purdue in 1935 as a career counselor for women and an adviser in aeronautics. During campus visits, she stayed in South Hall, now called Duhme Hall. She encouraged women to pursue careers in fields such as aviation. In 1937, she and navigator Fred Noonan disappeared during an attempt to fly around the world."
+    },
+    {
+        "word": "Neil Armstrong",
+        "meaning": "Purdue engineering grad and first person on the Moon",
+        "definition": "Armstrong graduated from Purdue in 1955 with a degree in aeronautical engineering. He played baritone in the All-American Marching Band and co-directed a student musical. In 1969, he became the first person to walk on the Moon during Apollo 11. Purdue dedicated its Neil Armstrong Hall of Engineering in 2007."
+    },
+    {
+        "word": "World's Largest Drum",
+        "meaning": "Giant bass drum in Purdue's marching band",
+        "definition": "Purdue's Big Bass Drum dates to 1921 and still uses its original eight-foot frame. It stands about ten feet tall on its field carriage and takes a six-person crew to handle it. Fans can spot it at All-American Marching Band performances."
+    },
+    {
+        "word": "Purdue Pete",
+        "meaning": "Hammer-carrying Purdue sports mascot",
+        "definition": "Purdue Pete began as a University Book Store advertising character and later became a familiar face at Purdue athletic events. His oversized head, hard hat, and hammer give him the look of a boilermaker. The Boilermaker Special is Purdue's official university mascot."
+    },
+    {
+        "word": "Clapping Circle",
+        "meaning": "Campus circle where claps echo like chirps",
+        "definition": "Stand in the middle of this circle near Stewart Center and clap. Sound bouncing off the surrounding steps comes back as a high-pitched chirp."
+    },
+    {
+        "word": "WALC",
+        "meaning": "Popular campus study spot with a huge atrium",
+        "definition": "The Wilmeth Active Learning Center houses classrooms, study spaces, and the Library of Engineering and Science. Students use its open atrium and study areas for everything from group projects to exam prep."
+    },
+    {
+        "word": "Den Pop",
+        "meaning": "Mix-your-own fountain soda from the Discount Den",
+        "definition": "A Den Pop is a fountain drink from the Discount Den. Part of the fun is mixing different sodas to make your own flavor combination."
+    },
+    {
+        "word": "Boiler Gold Rush",
+        "meaning": "Purdue's welcome week for new students",
+        "definition": "Boiler Gold Rush, or BGR, helps new students get to know campus, meet their classmates, and learn Purdue traditions before classes begin."
+    },
+    {
+        "word": "Bike in a Tree",
+        "meaning": "Campus prank that leaves a bike in the branches",
+        "definition": "Bicycles occasionally turn up in trees around Purdue, an odd campus sight the university has featured in its videos about Purdue traditions."
+    },
+    {
+        "word": "Lion Head Fountain",
+        "meaning": "Campus fountain with water spouting from lions' mouths",
+        "definition": "This Purdue landmark gets its name from the sculpted lion heads that serve as its water spouts."
+    },
+    {
+        "word": "Dead Week",
+        "meaning": "Last week of classes before finals",
+        "definition": "Students call the week before final exams Dead Week. It's often spent wrapping up projects, reviewing notes, and getting ready for exams."
+    },
+    {
+        "word": "Mitch Daniels",
+        "meaning": "Former Indiana governor who served twice as Purdue president",
+        "definition": "Daniels led Purdue from 2013 to 2022, when the university kept undergraduate tuition flat. He returned as interim president in July 2026, with Jay B. Silveria scheduled to take over on February 1, 2027."
+    },
+    {
+        "word": "Tarkington Hall",
+        "meaning": "The dorm famous for no AC in the rooms",
+        "definition": "Tarkington is a Purdue residence hall known for dorm rooms without AC. The central lounges have AC, so they're a place to cool off and hang out."
+    },
+    {
+        "word": "Wiley Dining Court",
+        "meaning": "The dining court everyone talks about on steak night",
+        "definition": "Wiley serves pizza, comfort food, and Mexican dishes at La Fonda. Steak shows up on the rotating menu and is a favorite among students."
+    },
+    {
+        "word": "Hillenbrand Dining Court",
+        "meaning": "Dining court inside Hillenbrand Hall",
+        "definition": "Hillenbrand is one of Purdue's five residential dining courts, located inside the residence hall that shares its name."
+    },
+    {
+        "word": "Harrison Grill",
+        "meaning": "Late-night Dining Dollars spot in Harrison's basement",
+        "definition": "Students head downstairs in Harrison Hall to grab food with Dining Dollars and hang out with friends. Purdue's dining site lists the spot as Shenye at Harrison Grill."
+    },
+    {
+        "word": "Pete's Za",
+        "meaning": "Grab-and-go pizza at Tarkington",
+        "definition": "Pete's Za is a Quick Bite spot at Tarkington Hall where students can pick up pizza with a meal swipe."
+    },
+    {
+        "word": "Earhart Dining Court",
+        "meaning": "Dining court inside the dorm named for Amelia Earhart",
+        "definition": "Earhart Dining Court is located in Earhart Hall and also has an On-the-GO! location for students picking up a meal to take with them."
+    },
+    {
+        "word": "Purdue Memorial Union",
+        "meaning": "Campus gathering spot with food and a hotel",
+        "definition": "The Purdue Memorial Union, or PMU, is a campus gathering place with restaurants, event spaces, and the Union Club Hotel."
+    },
+    {
+        "word": "1bowl",
+        "meaning": "Grab-and-go rice and entrée bowls at Meredith",
+        "definition": "1bowl at Meredith Hall serves made-to-order hot and cold entrée bowls on a rotating menu that students can get with a meal swipe."
+    },
+    {
+        "word": "Sushi Boss",
+        "meaning": "Build-your-own sushi rolls on campus",
+        "definition": "At Sushi Boss, students can choose a signature roll or pick their own ingredients and have a roll made to order."
+    },
+    {
+        "word": "Ford Dining Court",
+        "meaning": "Dining court near Cary Quad and Ross-Ade",
+        "definition": "Ford is a residential dining court on the north side of campus, near Cary Quadrangle and Ross-Ade Stadium."
+    },
+    {
+        "word": "Windsor Dining Court",
+        "meaning": "Dining court in the Windsor Halls complex",
+        "definition": "Windsor Dining Court serves students in the Windsor Halls area and has a separate On-the-GO! option."
+    },
+    {
+        "word": "Veo Ride",
+        "meaning": "App rental for a scooter ride across campus",
+        "definition": "Veo lets riders use an app to unlock a shared scooter for short trips around campus and West Lafayette."
+    },
+    {
+        "word": "shlobb",
+        "meaning": "Shreve lobby hangout and study spot",
+        "definition": "Shlobb is the nickname for the Shreve Hall lobby, where students hang out with friends or study. Shreve also has private study rooms and conference spaces."
+    },
+    {
+        "word": "Greek Life",
+        "meaning": "Purdue's fraternities and sororities",
+        "definition": "Greek Life is the campus community of fraternities and sororities, whose chapters organize social activities, service, and philanthropy."
+    },
+    {
+        "word": "Jedi Room",
+        "meaning": "The round Star Wars-looking room on Beering's seventh floor",
+        "definition": "Officially the Vision 21 Conference Room, it gets its nickname from the round layout and wraparound windows that make it look like the Jedi Council chamber."
+    },
+    {
+        "word": "Chipmunks",
+        "meaning": "Tiny striped rodents around campus",
+        "definition": "Chipmunks are small rodents with stripes along their backs, often seen darting between bushes and walkways."
+    },
+    {
+        "word": "Mad Mushroom",
+        "meaning": "West Lafayette pizza spot known for cheesestix",
+        "definition": "Mad Mushroom serves pizza and its signature cheesestix, cheesy breadsticks served with dipping sauce."
+    },
+    {
+        "word": "AJ's",
+        "meaning": "Campus-area spot for burgers and loaded fries",
+        "definition": "AJ's is a West Lafayette restaurant near Purdue serving burgers, fries, and other casual comfort food."
+    },
+    {
+        "word": "Tsaocaa",
+        "meaning": "Bubble tea spot with milk teas and fruit teas",
+        "definition": "Tsaocaa is a tea shop near Purdue where students can order bubble tea, fruit tea, and drinks with customizable toppings."
+    },
+    {
+        "word": "Feng Cha",
+        "meaning": "Bubble tea shop known for Dirty Boba",
+        "definition": "Feng Cha serves fruit teas, milk teas, and specialty drinks such as Dirty Boba, a brown sugar boba drink."
+    },
+    {
+        "word": "Purdue University Airport",
+        "meaning": "First university-owned airport in the United States",
+        "definition": "Established in 1930, Purdue University Airport is part of the university's aviation history and serves as a base for flight training."
+    },
+    {
+        "word": "Boilermaker Special",
+        "meaning": "Purdue's official mascot, a train that drives around campus",
+        "definition": "The Boilermaker Special is built to look like a steam train and drives on roads around campus. The Purdue Reamer Club takes care of it and brings it to university events."
+    },
+    {
+        "word": "Boilermaker Market",
+        "meaning": "Campus markets for grab-and-go food and snacks",
+        "definition": "Boilermaker Markets sell quick meals, snacks, and drinks at several campus locations. Students can use leftover meal swipes for eligible items at participating locations."
+    },
+    {
+        "word": "Pilk",
+        "meaning": "Blue Powerade mixed with milk",
+        "definition": "A Purdue dining court concoction that students mix and chug. Some students remember trying it during Boiler Gold Rush."
+    },
 ];
 
 const screens = document.querySelectorAll(".screen");
@@ -68,6 +233,8 @@ function nextWord() {
     currentWord = deck.shift();
     lastWord = currentWord.word;
     wordDisplay.textContent = currentWord.word;
+    document.querySelector("#meaning").textContent = currentWord.meaning;
+    document.querySelector("#meaning").hidden = false;
 }
 
 async function startRound() {
@@ -93,6 +260,7 @@ async function startRound() {
     showScreen("round-screen");
     testControls.hidden = true;
     timerDisplay.textContent = "";
+    document.querySelector("#meaning").hidden = true;
 
     for (let count = 3; count >= 1; count--) {
         wordDisplay.textContent = "Starting in " + count;
@@ -169,6 +337,10 @@ function finishRound() {
         return;
     }
 
+    if (state === "playing" && currentWord) {
+    answers.push({ ...currentWord, correct: false });
+    }
+
     clearInterval(roundTimer);
     state = "results";
 
@@ -192,7 +364,7 @@ function finishRound() {
             answer.word + " — " +
             (answer.correct ? "Correct" : "Passed");
 
-        definition.textContent = answer.definition;
+        definition.textContent = answer.meaning;
 
         item.append(title, definition);
         resultsList.append(item);
@@ -285,7 +457,7 @@ exitButton.addEventListener("click", () => {
 
 // IPHONE TILT CONTROLS
 
-// Tilt settings — easy to adjust later.
+// Tilt settings easy to adjust later.
 const TILT_ANGLE = 25;
 const RESET_ANGLE = 20;
 const TILT_HOLD_MS = 80;
@@ -488,6 +660,7 @@ pauseButton.addEventListener("click", () => {
 
         resetTiltAfterPause();
         wordDisplay.textContent = "PAUSED";
+        document.querySelector("#meaning").hidden = true;
         pauseButton.textContent = "Resume";
         pauseButton.setAttribute("aria-pressed", "true");
 
@@ -498,6 +671,7 @@ pauseButton.addEventListener("click", () => {
         resetTiltAfterPause();
 
         wordDisplay.textContent = currentWord.word;
+        document.querySelector("#meaning").hidden = false;
         pauseButton.textContent = "Pause";
         pauseButton.setAttribute("aria-pressed", "false");
 
